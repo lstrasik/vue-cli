@@ -50,5 +50,16 @@
     "> 1%",
     "last 2 versions",
     "not dead"
-  ]
+  ],
+  "overrides": {
+    "sockjs@0.3.24": {
+      "websocket-driver": "^0.8.0"
+    },
+    "faye-websocket@0.11.4": {
+      "websocket-driver": "^0.8.0"
+    },
+    "yorkie": {
+      "cross-spawn": "^6.0.10"
+    }
+  }
 }
